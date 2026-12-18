@@ -27,11 +27,12 @@
             min-height: 100vh;
             padding: 28px 16px;
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
             font-family: "Segoe UI", Arial, sans-serif;
             color: #59516f;
-            background: radial-gradient(ellipse at 15% 15%, rgba(226, 201, 255, .55), transparent 45%), radial-gradient(ellipse at 85% 85%, rgba(255, 207, 228, .55), transparent 45%), linear-gradient(135deg, #f1e5ff 0%, #fbf5ff 48%, #ffe8f3 100%);
+            background: radial-gradient( ellipse at 15% 15%, rgba(226, 201, 255, .55), transparent 45% ), radial-gradient( ellipse at 85% 85%, rgba(255, 207, 228, .55), transparent 45% ), linear-gradient( 135deg, #f1e5ff 0%, #fbf5ff 48%, #ffe8f3 100% );
         }
 
         .pagina {
@@ -40,6 +41,10 @@
             margin: auto;
             position: relative;
             z-index: 1;
+            flex: 1 0 auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
         }
 
         .tarjeta {
